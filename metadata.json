@@ -1,0 +1,6 @@
+{
+  "name": "BioQuest Arena",
+  "description": "Arena de Simulados e Gamificação em Ciências Biológicas (Enade - IFPB Cabedelo)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
